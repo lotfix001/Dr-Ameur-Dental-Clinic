@@ -18,6 +18,8 @@ export default defineConfig(async ({ mode }) => {
   }
 
   return {
+    // GitHub Pages project sites are hosted under /<repository-name>/.
+    base: '/Dr-Ameur-Dental-Clinic/',
     plugins,
     envPrefix: ['VITE_', 'NEXT_PUBLIC_'],
     define: processEnvDefines,
